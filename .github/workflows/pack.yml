@@ -137,7 +137,7 @@ jobs:
             echo "no WEB_DISPATCH_TOKEN — skipping web deploy trigger"
             exit 0
           fi
-          gh api repos/bakatrouble/bakajiten-web/dispatches \
+          gh api repos/bakatrouble/bakajiten/dispatches \
             -f event_type=data-updated \
             -f client_payload[tag]="${{ steps.tag.outputs.tag }}" \
             --silent && echo "web deploy dispatched"
